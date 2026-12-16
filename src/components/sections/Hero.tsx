@@ -34,7 +34,7 @@ export function Hero() {
   return (
     <section
       id="inicio"
-      className="relative flex min-h-screen w-full max-w-5xl flex-col justify-center px-6 pt-10 pb-16 lg:mr-auto lg:ml-8 lg:px-6"
+      className="relative flex min-h-screen w-full max-w-5xl flex-col justify-start px-6 pt-14 pb-16 sm:pt-16 lg:mr-auto lg:ml-8 lg:px-6 lg:pt-20"
     >
       <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-8">
         {/*Esta la Columna izquierda: Identidad y presentación en cascada */}
