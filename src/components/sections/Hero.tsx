@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Image from "next/image";
 import { motion } from "motion/react";
@@ -37,7 +37,7 @@ export function Hero() {
       className="relative flex min-h-screen w-full max-w-5xl flex-col justify-start px-6 pt-14 pb-16 sm:pt-16 lg:mr-auto lg:ml-8 lg:px-6 lg:pt-20"
     >
       <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-8">
-        {/*Esta la Columna izquierda: Identidad y presentación en cascada */}
+        {/*Esta la Columna izquierda: Identidad y presentaciÃ³n en cascada */}
         <motion.div
           variants={textContainer}
           initial="hidden"
@@ -49,7 +49,7 @@ export function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-purple-400/25 bg-[#190f28] px-3.5 py-1.5 text-xs font-medium text-purple-200"
           >
             <Code2 className="h-3.5 w-3.5 text-pink-400" />
-            <span>React · Next.js · TypeScript · Node.js</span>
+            <span>React Â· Next.js Â· TypeScript Â· Node.js</span>
           </motion.div>
 
           <motion.h1
@@ -69,12 +69,12 @@ export function Hero() {
           >
             Desarrolladora web enfocada en construir interfaces claras,
             experiencias interactivas y aplicaciones funcionales de principio a
-            fin—combinando desarrollo, diseño visual y aprendizaje continuo.
+            fin combinando desarrollo, diseño visual y aprendizaje continuo.
           </motion.p>
 
           <motion.div
             variants={textItem}
-            className="flex flex-wrap items-center gap-3.5 pt-1"
+            className="flex flex-wrap items-center gap-3.5 pt-10"
           >
             <motion.a
               whileHover={{ scale: 1.03 }}
@@ -94,6 +94,22 @@ export function Hero() {
             >
               Conocer más de mí
             </motion.a>
+          </motion.div>
+
+          <motion.div
+            variants={textItem}
+            className="mt-10 max-w-lg space-y-1.5 border-l border-pink-500/30 py-2 pl-4"
+          >
+            <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-pink-300/90">
+              Actualmente
+            </p>
+            <p className="text-sm leading-relaxed text-[#cbbde2]">
+              Construyendo proyectos web personales y fortaleciendo mis bases en
+              desarrollo full-stack.
+            </p>
+            <p className="text-sm text-[#cbbde2]/75">
+              Tantoyuca, Ver. · Abierta a nuevas oportunidades.
+            </p>
           </motion.div>
         </motion.div>
 
@@ -147,7 +163,7 @@ export function Hero() {
             <div className="relative aspect-square w-60 overflow-hidden rounded-2xl border border-white/10 bg-[#0c0714] sm:w-64">
               <Image
                 src="/estredev_pixel_chibi.png"
-                alt="Ilustración pixel chibi de Estrella"
+                alt="IlustraciÃ³n pixel chibi de Estrella"
                 fill
                 priority
                 className="object-cover"
