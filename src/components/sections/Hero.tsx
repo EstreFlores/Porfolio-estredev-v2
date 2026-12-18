@@ -49,7 +49,7 @@ export function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-purple-400/25 bg-[#190f28] px-3.5 py-1.5 text-xs font-medium text-purple-200"
           >
             <Code2 className="h-3.5 w-3.5 text-pink-400" />
-            <span>React Â· Next.js Â· TypeScript Â· Node.js</span>
+            <span>React · Next.js · TypeScript · Node.js</span>
           </motion.div>
 
           <motion.h1

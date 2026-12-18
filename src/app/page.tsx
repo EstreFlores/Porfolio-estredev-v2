@@ -1,4 +1,5 @@
 import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
 import { WorkspaceSections } from "@/components/sections/WorkspaceSections";
 
@@ -9,6 +10,7 @@ export default function HomePage() {
       <main className="min-w-0 flex-1 overflow-x-clip">
         <Hero />
         <WorkspaceSections />
+        <Footer />
       </main>
     </div>
   );
