@@ -79,12 +79,13 @@ export function WorkspaceSections() {
               className="flex flex-col justify-between rounded-2xl border border-purple-400/20 bg-[#170d26]/90 p-5 shadow-[0_12px_30px_rgba(0,0,0,0.3)] transition-colors hover:border-pink-500/45"
             >
               <div>
-                <div className="flex items-center justify-between text-xs text-pink-300">
-                  <span className="font-mono">{project.year}</span>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-mono text-[11px] text-pink-300/90">{project.year}</span>
                   <span className="rounded-full border border-purple-400/25 bg-purple-500/10 px-2.5 py-0.5 text-purple-200">
                     {project.category}
                   </span>
                 </div>
+                <p className="mt-2 text-[11px] font-medium text-rose-300/90">{project.status}</p>
 
                 <h3 className="mt-3 text-lg font-bold text-[#f8f5ff]">{project.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#cbbde2]">{project.summary}</p>

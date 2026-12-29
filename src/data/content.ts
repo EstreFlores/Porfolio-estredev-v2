@@ -3,6 +3,7 @@ export interface ProjectItem {
   title: string;
   year: string;
   category: "Full-Stack" | "Frontend";
+  status: "Terminado" | "En progreso" | "Colaborativo · pausado" | "Prototipo";
   summary: string;
   stack: string[];
   demoUrl?: string;
@@ -20,12 +21,23 @@ export interface ExperienceItem {
 
 export const projects: ProjectItem[] = [
   {
+    id: "gestion-turnos-v2",
+    title: "Gestión de Turnos con IA",
+    year: "2026",
+    category: "Full-Stack",
+    status: "En progreso",
+    summary: "Descripción pendiente.",
+    stack: ["Next.js", "TypeScript", "IA"],
+    demoUrl: "https://gestion-turnos-v2.vercel.app",
+    repoUrl: "https://github.com/EstreFlores/gestion-turnos-v2",
+  },
+  {
     id: "mispuntosqr",
     title: "mispuntosqr",
     year: "2026",
     category: "Full-Stack",
-    summary:
-      "Plataforma de fidelización con códigos QR para clientes y recompensas, construida sobre una base existente con flujos de usuario y lógica de puntos.",
+    status: "Colaborativo · pausado",
+    summary: "Descripción pendiente.",
     stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Supabase"],
   },
   {
@@ -33,8 +45,8 @@ export const projects: ProjectItem[] = [
     title: "SmashBurger Menú QR",
     year: "2026",
     category: "Frontend",
-    summary:
-      "Carta digital interactiva accesible por QR con flujos diferenciados para pedir en mesa o solicitar envío a domicilio.",
+    status: "Prototipo",
+    summary: "Descripción pendiente.",
     stack: ["TypeScript", "Tailwind CSS", "shadcn/ui"],
   },
   {
@@ -42,8 +54,8 @@ export const projects: ProjectItem[] = [
     title: "Cápsula Interactiva & Quiz",
     year: "2026",
     category: "Frontend",
-    summary:
-      "Aplicación web interactiva con contadores en tiempo real, dinámicas de preguntas desbloqueables y galería de recuerdos.",
+    status: "Prototipo",
+    summary: "Descripción pendiente.",
     stack: ["React", "TypeScript", "Tailwind CSS", "Motion"],
   },
   {
@@ -51,35 +63,59 @@ export const projects: ProjectItem[] = [
     title: "FinanzasApp & Monitoreo IoT",
     year: "2023",
     category: "Frontend",
-    summary:
-      "Interfaces enfocadas en claridad visual y datos en tiempo real: app móvil financiera en Flutter y panel web conectado a sensores IoT.",
+    status: "Terminado",
+    summary: "Descripción pendiente.",
     stack: ["Flutter", "TypeScript", "IoT", "UI"],
   },
 ];
 
 export const experiences: ExperienceItem[] = [
   {
-    id: "peru-sim",
-    role: "Front-End Developer — Simulación / Equipo en Perú",
-    context: "Desarrollo colaborativo remoto",
-    period: "2025",
+    id: "power-self",
+    role: "Frontend Developer · Power Self Technologies",
+    context: "Remoto, México",
+    period: "Mar 2026 – Jun 2026",
     description:
-      "Participación remota en equipo construyendo componentes reutilizables e interfaces web con ciclos de entrega, revisión de código y arquitectura modular.",
+      "Diseño y desarrollo de un módulo en Odoo 19 para componentes reutilizables (snippets), unificando la arquitectura de 3 landing pages corporativas.",
     highlights: [
-      "Desarrollo de componentes frontend limpios y reutilizables",
-      "Coordinación remota y adaptación a estándares del equipo",
+      "Unificación de arquitectura para mejorar la mantenibilidad del código",
+      "Reducción de redundancia en el desarrollo de landing pages",
     ],
   },
   {
-    id: "mexico-sim",
-    role: "Front-End Developer — Simulaciones / Equipos en México",
-    context: "Trabajo en equipo y simulaciones ágiles",
-    period: "2024",
+    id: "visioner7",
+    role: "Frontend Developer · Visioner7 Innova",
+    context: "Remoto, Arequipa, Perú",
+    period: "Feb 2025 – Jul 2025",
     description:
-      "Colaboración en proyectos web en equipo resolviendo vistas, flujos interactivos y conexión con servicios/APIs bajo dinámicas de simulación laboral.",
+      "Desarrollo de interfaces responsive con Angular 19 y TypeScript, creando componentes reutilizables y optimizando la experiencia en pantallas críticas.",
     highlights: [
-      "Construcción de interfaces responsivas y flujos de usuario",
-      "Trabajo colaborativo con control de versiones y entregas iterativas",
+      "12 componentes reutilizables que redujeron la duplicación de código en un 60%",
+      "Mejora de la experiencia de usuario en un 45% y apoyo en pruebas funcionales",
+    ],
+  },
+  {
+    id: "igrowker-reffindr",
+    role: "Frontend Developer · Igrowker (Reffindr)",
+    context: "Remoto, Valencia, España",
+    period: "Nov 2024 – Dic 2024",
+    description:
+      "Desarrollo de componentes reutilizables en React para una plataforma inmobiliaria, cuidando la consistencia visual y la accesibilidad.",
+    highlights: [
+      "8 componentes reutilizables que redujeron el tiempo de desarrollo en un 40%",
+      "UI consistente y accesible con Tailwind CSS y Chakra UI",
+    ],
+  },
+  {
+    id: "igrowker-ugo",
+    role: "Frontend Developer · Igrowker (Ugo!)",
+    context: "Remoto, Valencia, España",
+    period: "Abr 2024 – May 2024",
+    description:
+      "Diseño e implementación de la interfaz de un marketplace de experiencias turísticas, integrando datos dinámicos en tiempo real en un entorno ágil.",
+    highlights: [
+      "Interfaz construida con React, Vite y Chakra UI",
+      "Trabajo colaborativo con Git/GitHub en flujos de trabajo ágiles",
     ],
   },
 ];
