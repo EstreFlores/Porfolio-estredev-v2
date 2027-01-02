@@ -194,7 +194,7 @@ export function WorkspaceSections() {
           </p>
 
           <p className="mt-3 text-sm leading-relaxed text-[#cbbde2] sm:text-base">
-            Fuera del editor me encanta el diseño y las ilustraciones, entrenar constancia, pasar
+            Fuera del editor me encanta entrenar con constancia, pasar
             tiempo con mis perritos y darle a cada proyecto un toque cálido y auténtico.
           </p>
         </motion.div>
